@@ -1,0 +1,30 @@
+print("Selam dünya!")
+
+isim = "yigit"
+yas = 17
+print(f"{isim} {yas} yaşında bir öğrencidir.")
+
+x, y, z = "Kırmızı", "Yeşil", "Mavi"
+print(x, y, z)
+
+degisken = "deneme"
+Degisken = "farklı"
+print(degisken, Degisken)
+
+a = b = 25
+print(a, b)
+
+deger = True
+print(type(deger))
+
+x = 9.9
+print(int(x))
+
+yazi = "yigit göleye  çıktı"
+print("göle " in yazi)
+
+isim = "yigit"
+print(isim.capitalize())
+
+para = 153.4521
+print(f"Toplam tutar: {para:.2f} TL")
